@@ -31,6 +31,21 @@ export async function setLanguage(language) {
       link.href = DIETARY_FORM_URLS[nextLanguage];
     });
 
+    document.querySelectorAll('[data-travel-link]').forEach((link) => {
+      const travelLanguage = link.dataset.travelLink;
+      link.hidden = nextLanguage === 'hu' || travelLanguage !== nextLanguage;
+      link.style.display = link.hidden ? 'none' : '';
+    });
+
+    document.querySelectorAll('[data-travel-card]').forEach((card) => {
+      card.hidden = nextLanguage === 'hu';
+      card.style.display = card.hidden ? 'none' : '';
+    });
+
+    document.querySelectorAll('[data-guest-grid]').forEach((grid) => {
+      grid.classList.toggle('guest-grid--two-columns', nextLanguage === 'hu');
+    });
+
     document.querySelectorAll('[data-language]').forEach((button) => {
       const active = button.dataset.language === nextLanguage;
       button.classList.toggle('language-switcher__button--active', active);

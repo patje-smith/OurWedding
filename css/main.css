@@ -6,6 +6,7 @@ body { margin: 0; font-family: var(--font-sans); color: var(--color-stone-800); 
 img { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; }
+[hidden] { display: none !important; }
 
 .navbar { position: fixed; inset: 0 0 auto; z-index: 50; height: 5rem; border-bottom: 1px solid var(--color-sage-200); background: rgba(247,248,243,.92); backdrop-filter: blur(12px); }
 .navbar__inner { max-width: var(--content-width); height: 100%; margin: auto; padding: 0 1.25rem; display: flex; align-items: center; justify-content: space-between; }
@@ -133,12 +134,18 @@ button { font: inherit; }
 
 .guest-corner { max-width: 76rem; }
 .guest-corner .section__header { margin-bottom: 3rem; }
-.guest-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+.guest-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.guest-grid--two-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .guest-card { min-height: 24rem; }
 .guest-card__timing { margin: 0 0 .85rem; color: var(--color-sage-900); font-size: .7rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
 .guest-card__action { width: 100%; min-height: 3.25rem; margin-top: 1.5rem; }
+.guest-card__actions { display: grid; gap: .75rem; margin-top: 1.25rem; }
+.guest-card__actions .guest-card__action { margin-top: 0; }
 .guest-card__sharing { margin-top: 1.25rem; }
 .guest-card__sharing .guest-card__action { margin-top: 0; }
+.guest-card__qr-disclosure { margin-bottom: 1rem; text-align: center; }
+.guest-card__qr-disclosure summary { display: inline-block; color: var(--color-sage-700); font-size: .72rem; font-weight: 600; letter-spacing: .04em; text-decoration: underline; text-underline-offset: .2rem; cursor: pointer; }
+.guest-card__qr-disclosure .guest-card__qr { margin-top: .65rem; }
 .guest-card__qr { min-height: 7rem; margin-top: 1rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .65rem; border: 1px solid var(--color-sage-200); border-radius: var(--radius-md); background: var(--color-sage-50); color: var(--color-stone-500); text-align: center; }
 .guest-card__qr a { display: block; width: min(9.5rem, 70%); border-radius: var(--radius-sm); background: white; }
 .guest-card__qr img { display: block; width: 100%; height: auto; }
