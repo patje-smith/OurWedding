@@ -1,6 +1,6 @@
 {
   "nav.story": "Our Story", "nav.program": "Schedule", "nav.travel": "Location & Travel", "nav.guests": "Guest Corner",
-  "hero.subtitle": "We are getting married", "hero.date": "March 5, 2027", "hero.cta": "View Guest Corner",
+  "hero.subtitle": "We are getting married", "hero.date": "March 5, 2027", "hero.location": "Lecce, Puglia, Italy", "hero.motto": "Love never fails",
   "timer.days": "Days", "timer.hours": "Hours", "timer.minutes": "Minutes", "timer.seconds": "Seconds",
   "story.tag": "Welcome", "story.title": "Our Story", "story.quote": "This time, with no return ticket.",
   "story.p1": "We met in Philadelphia in July 2024, at an international convention. One of us lived in the Netherlands, the other in Sicily: definitely not the easiest way to start a love story!",
@@ -25,7 +25,7 @@
   "travel.lecce.title": "Discover Lecce", "travel.lecce.desc": "Famous for its golden baroque architecture, delicious cuisine, and charming streets. Feel free to extend your stay and explore Puglia!", "travel.mapbtn": "Open in Google Maps",
   "guest.tag": "Patrik & Francesca • March 5, 2027", "guest.title": "Guest Corner",
   "guest.dietary.timing": "Before the Wedding", "guest.dietary.title": "Allergies & Dietary Needs", "guest.dietary.text": "Please let us know about any food allergies or dietary requirements ahead of time. Sharing them early helps us plan the menu and make sure everyone is well taken care of throughout the celebration.", "guest.dietary.button": "Share Your Dietary Needs",
-  "guest.photos.timing": "On the Wedding Day • March 5, 2027", "guest.photos.title": "Share Wedding Day Pictures", "guest.photos.text": "Capture candid shots, celebration moments, photobooth fun, and Polaroids, then upload them to our shared Google Photos album on the wedding day. We’d love to see the day through your eyes!", "guest.photos.button": "Open Shared Photo Album", "guest.photos.qr": "Scan to open the shared photo album", "guest.photos.qr.toggle": "Show QR code",
-  "guest.travel.timing": "Before the Wedding", "guest.travel.title": "Travel & Itinerary", "guest.travel.text": "Share your arrival and departure dates, airport (Bari or Brindisi), and travel plans in Puglia so we can help with local tips and get-togethers.", "guest.travel.button.en": "Open Form (English)", "guest.travel.button.it": "Apri il modulo (Italiano)",
+  "guest.photos.timing": "On the Wedding Day • March 5, 2027", "guest.photos.title": "Share Wedding Day Pictures", "guest.photos.text": "Capture candid shots and celebration moments, then upload them to our shared Google Photos album on the wedding day. We’d love to see the day through your eyes!", "guest.photos.button": "Open Shared Photo Album", "guest.photos.qr": "Scan to open the shared photo album", "guest.photos.qr.toggle": "Show QR code",
+  "guest.travel.timing": "Before the Wedding", "guest.travel.title": "Travel & Itinerary", "guest.travel.text": "Share your arrival and departure dates, airport (Bari or Brindisi), and travel plans in Puglia so we can help with local tips and get-togethers.", "guest.travel.button.en": "Open Form", "guest.travel.button.it": "Apri il modulo",
   "footer.rights": "All rights reserved."
 }
