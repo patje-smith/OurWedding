@@ -139,8 +139,9 @@ button { font: inherit; }
 .guest-card__action { width: 100%; min-height: 3.25rem; margin-top: 1.5rem; }
 .guest-card__sharing { margin-top: 1.25rem; }
 .guest-card__sharing .guest-card__action { margin-top: 0; }
-.guest-card__qr { min-height: 7rem; margin-top: 1rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .45rem; border: 1px dashed var(--color-sage-400); border-radius: var(--radius-md); background: var(--color-sage-50); color: var(--color-stone-500); text-align: center; }
-.guest-card__qr i { color: var(--color-sage-900); font-size: 1.5rem; }
+.guest-card__qr { min-height: 7rem; margin-top: 1rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .65rem; border: 1px solid var(--color-sage-200); border-radius: var(--radius-md); background: var(--color-sage-50); color: var(--color-stone-500); text-align: center; }
+.guest-card__qr a { display: block; width: min(9.5rem, 70%); border-radius: var(--radius-sm); background: white; }
+.guest-card__qr img { display: block; width: 100%; height: auto; }
 .guest-card__qr span { font-size: .72rem; letter-spacing: .04em; }
 
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }

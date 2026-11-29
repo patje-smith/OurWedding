@@ -52,7 +52,7 @@
             <h2 class="info-card__title" data-i18n="guest.dietary.title">Allergies &amp; Dietary Needs</h2>
             <p class="info-card__text" data-i18n="guest.dietary.text">Please let us know about any food allergies or dietary requirements ahead of time. Sharing them early helps us plan the menu and make sure everyone is well taken care of throughout the celebration.</p>
           </div>
-          <a class="button guest-card__action" href="https://forms.gle/V7TpHXp1kcBoMt3G9" target="_blank" rel="noopener noreferrer">
+          <a class="button guest-card__action" data-dietary-link href="https://forms.gle/V7TpHXp1kcBoMt3G9" target="_blank" rel="noopener noreferrer">
             <i class="fa-solid fa-list-check" aria-hidden="true"></i>
             <span data-i18n="guest.dietary.button">Share Your Dietary Needs</span>
           </a>
@@ -71,8 +71,10 @@
               <span data-i18n="guest.photos.button">Open Shared Photo Album</span>
             </a>
             <div class="guest-card__qr">
-              <i class="fa-solid fa-qrcode" aria-hidden="true"></i>
-              <span data-i18n="guest.photos.qr">Album QR code coming soon</span>
+              <a href="https://photos.app.goo.gl/uEW19UkAcS4enzAo9" target="_blank" rel="noopener noreferrer" aria-label="Open the shared photo album">
+                <img src="images/QR%20code.svg" alt="QR code for the shared photo album">
+              </a>
+              <span data-i18n="guest.photos.qr">Scan to open the shared photo album</span>
             </div>
           </div>
         </article>
