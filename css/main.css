@@ -118,7 +118,6 @@ button { font: inherit; }
 .guest-corner .guest-grid { position: relative; z-index: 1; max-width: 76rem; margin-inline: auto; }
 .guest-corner .section__header { margin-bottom: 3rem; }
 .guest-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
-.guest-grid--two-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .guest-card { min-height: 24rem; }
 .guest-card__timing { margin: 0 0 .85rem; color: var(--color-sage-900); font-size: .7rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
 .guest-card__action { width: 100%; min-height: 3.25rem; margin-top: 1.5rem; }

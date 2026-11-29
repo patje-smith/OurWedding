@@ -3,6 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    const base = document.createElement('base');
+    base.href = window.location.pathname.startsWith('/our-wedding/') ? '/our-wedding/' : '/';
+    document.head.append(base);
+  </script>
   <title>Schedule | Patrik &amp; Francesca</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,10 +20,10 @@
     <div class="navbar__inner">
       <a class="navbar__brand" href="index.html" aria-label="Patrik and Francesca home">P &amp; F</a>
       <div class="navbar__desktop">
-        <a class="nav__link" data-page="index.html" href="index.html#story" data-i18n="nav.story">Our Story</a>
-        <a class="nav__link" data-page="program.html" href="program.html" data-i18n="nav.program">Schedule</a>
-        <a class="nav__link" data-page="guests.html" href="guests.html" data-i18n="nav.guests">Guest Corner</a>
-        <a class="nav__link" data-page="travel.html" href="travel.html" data-i18n="nav.travel">Location &amp; Travel</a>
+        <a class="nav__link" data-page="home" href="index.html#story" data-i18n="nav.story">Our Story</a>
+        <a class="nav__link" data-page="program" href="program.html" data-i18n="nav.program">Schedule</a>
+        <a class="nav__link" data-page="guests" href="guests.html" data-i18n="nav.guests">Guest Corner</a>
+        <a class="nav__link" data-page="travel" href="travel.html" data-i18n="nav.travel">Location &amp; Travel</a>
       </div>
       <div class="navbar__actions">
         <div class="language-switcher" role="group" aria-label="Choose language">
@@ -30,10 +35,10 @@
       </div>
     </div>
     <div class="mobile-menu">
-      <a class="mobile-menu__link" data-page="index.html" href="index.html#story" data-i18n="nav.story">Our Story</a>
-      <a class="mobile-menu__link" data-page="program.html" href="program.html" data-i18n="nav.program">Schedule</a>
-      <a class="mobile-menu__link" data-page="guests.html" href="guests.html" data-i18n="nav.guests">Guest Corner</a>
-      <a class="mobile-menu__link" data-page="travel.html" href="travel.html" data-i18n="nav.travel">Location &amp; Travel</a>
+      <a class="mobile-menu__link" data-page="home" href="index.html#story" data-i18n="nav.story">Our Story</a>
+      <a class="mobile-menu__link" data-page="program" href="program.html" data-i18n="nav.program">Schedule</a>
+      <a class="mobile-menu__link" data-page="guests" href="guests.html" data-i18n="nav.guests">Guest Corner</a>
+      <a class="mobile-menu__link" data-page="travel" href="travel.html" data-i18n="nav.travel">Location &amp; Travel</a>
     </div>
   </nav>
 

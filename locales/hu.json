@@ -1,4 +1,8 @@
 {
+  "page.home.title": "Patrik & Francesca | 2027. március 5. - Lecce, Olaszország",
+  "page.program.title": "Program | Patrik & Francesca",
+  "page.guests.title": "Vendégsarok | Patrik & Francesca",
+  "page.travel.title": "Helyszín és utazás | Patrik & Francesca",
   "nav.story": "Történetünk", "nav.program": "Program", "nav.travel": "Helyszín és utazás", "nav.guests": "Vendégsarok",
   "hero.subtitle": "Összeházasodunk", "hero.date": "2027. március 5.", "hero.location": "Lecce, Puglia, Olaszország", "hero.motto": "A szeretet soha nem múlik el",
   "timer.days": "Nap", "timer.hours": "Óra", "timer.minutes": "Perc", "timer.seconds": "Másodperc",
@@ -26,6 +30,6 @@
   "guest.tag": "Patrik & Francesca • 2027. március 5.", "guest.title": "Vendégsarok",
   "guest.dietary.timing": "Az esküvő előtt", "guest.dietary.title": "Allergiák és étkezési igények", "guest.dietary.text": "Kérjük, időben jelezzétek, ha ételallergiátok vagy különleges étkezési igényetek van. Így előre megtervezhetjük a menüt, és gondoskodhatunk róla, hogy mindenki jól érezze magát az ünneplés alatt.", "guest.dietary.button": "Étkezési igények megadása",
   "guest.photos.timing": "Az esküvő napján • 2027. március 5.", "guest.photos.title": "Osszátok meg az esküvői képeket", "guest.photos.text": "Készítsetek spontán képeket, örökítsétek meg az ünneplés pillanatait, majd töltsétek fel őket a közös Google Fotók-albumunkba az esküvő napján. Szeretnénk a ti szemszögetekből is átélni ezt a napot!", "guest.photos.button": "Közös fotóalbum megnyitása", "guest.photos.qr": "Olvassátok be a közös fotóalbum megnyitásához", "guest.photos.qr.toggle": "QR-kód megjelenítése",
-  "guest.travel.timing": "Before the Wedding / Prima del matrimonio", "guest.travel.title": "Travel & Itinerary / Viaggio e itinerario", "guest.travel.text": "Share your arrival and departure dates, airport (Bari or Brindisi), and travel plans in Puglia so we can help with local tips and get-togethers. / Condividete le date di arrivo e partenza, l'aeroporto (Bari o Brindisi) e i vostri piani di viaggio in Puglia per aiutarci a organizzare al meglio consigli e momenti insieme.", "guest.travel.button.en": "Open Form", "guest.travel.button.it": "Apri il modulo",
+  "guest.travel.timing": "Before the Wedding", "guest.travel.title": "Travel & Itinerary", "guest.travel.text": "Share your arrival and departure dates, airport (Bari or Brindisi), and travel plans in Puglia so we can help with local tips and get-togethers.", "guest.travel.button.en": "Open Form", "guest.travel.button.it": "Apri il modulo",
   "footer.rights": "Minden jog fenntartva."
 }

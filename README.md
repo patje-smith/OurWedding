@@ -1,6 +1,6 @@
 # Patrik & Francesca — Wedding Website
 
-A static, modular wedding website for GitHub Pages. The default language is English (`en`); Italian and Hungarian are available through the language switcher.
+A static, modular wedding website for GitHub Pages. English (`en`) is the default; Italian (`it`) and Hungarian (`hu`) are available through the language switcher. Language and page are encoded in paths such as `/our-wedding/it/guests`.
 
 ## Structure
 
@@ -13,7 +13,9 @@ css/variables.css   Design tokens: colors, fonts, radius, shadows
 css/main.css        Responsive BEM styles and layout
 js/app.js           Mobile menu, active navigation, and module startup
 js/journey.js       CSV-driven combined travel distance card
-js/i18n.js          JSON loading and localStorage language persistence
+js/i18n.js          JSON loading, language-prefixed routing, and browser history sync
+js/404.js           GitHub Pages fallback for direct loads of language-prefixed routes
+404.html            GitHub Pages custom 404 entry point
 js/countdown.js     March 5, 2027 countdown for the home page
 locales/*.json      English, Italian, and Hungarian translations
 images/icons.svg    Shared SVG symbols used by the schedule
@@ -46,7 +48,7 @@ Keep layout rules in `css/main.css` and reusable design values in `css/variables
 
 Push the repository to GitHub, open **Settings → Pages**, and publish the repository's default branch. No build step or package installation is required.
 
-ES modules require a web server. GitHub Pages provides this automatically. For local preview, run `python -m http.server 8000` and visit `http://localhost:8000`.
+ES modules require a web server. GitHub Pages provides this automatically. The site uses `/our-wedding` as its deployment base path; its route fallback serves the existing static page while preserving the requested language URL. A missing or invalid language defaults to English. For a basic local preview of the source files, run `python -m http.server 8000` and visit `http://localhost:8000`; GitHub Pages routing fallback is only active when hosted on Pages.
 
 ## Adding or Changing Content
 
@@ -64,4 +66,4 @@ ES modules require a web server. GitHub Pages provides this automatically. For l
 - Keep English as the fallback and default language, with Italian and Hungarian translations.
 - Keep shared navigation and footer markup consistent on every page.
 - Add each translation key to every file in `locales/` and keep language switchers in sync.
-- Use BEM class names, preserve the Puglia visual style and existing external assets, and keep navigation links pointed to the `.html` pages.
+- Use BEM class names, preserve the Puglia visual style and existing external assets, and keep internal navigation language-aware.

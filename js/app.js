@@ -23,18 +23,6 @@ function initializeMobileMenu() {
   menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
 }
 
-function markActiveNavigationLink() {
-  const page = new URL(window.location.href).pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('[data-page]').forEach((link) => {
-    const active = link.dataset.page === page;
-    link.classList.toggle('nav__link--active', active);
-    link.classList.toggle('mobile-menu__link--active', active);
-    if (active) link.setAttribute('aria-current', 'page');
-    else link.removeAttribute('aria-current');
-  });
-}
-
 initializeI18n();
 initializeMobileMenu();
-markActiveNavigationLink();
 
