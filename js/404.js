@@ -1,4 +1,4 @@
-const SITE_BASE = '/our-wedding';
+const SITE_BASE = '/OurWedding';
 const PAGE_FILES = {
   home: 'index.html',
   program: 'program.html',
@@ -16,7 +16,7 @@ function getPage(segment) {
 
 function resolveRoute() {
   const segments = window.location.pathname
-    .replace(/^\/our-wedding\/?/, '')
+    .replace(/^\/OurWedding\/?/, '')
     .split('/')
     .filter(Boolean);
   const first = segments[0];

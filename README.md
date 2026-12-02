@@ -1,6 +1,6 @@
 # Patrik & Francesca — Wedding Website
 
-A static, modular wedding website for GitHub Pages. English (`en`) is the default; Italian (`it`) and Hungarian (`hu`) are available through the language switcher. Language and page are encoded in paths such as `/our-wedding/it/guests`.
+A static, modular wedding website for GitHub Pages. English (`en`) is the default; Italian (`it`) and Hungarian (`hu`) are available through the language switcher. On GitHub Pages, language and page are encoded in paths such as `/OurWedding/it/guests`.
 
 ## Structure
 
@@ -48,7 +48,7 @@ Keep layout rules in `css/main.css` and reusable design values in `css/variables
 
 Push the repository to GitHub, open **Settings → Pages**, and publish the repository's default branch. No build step or package installation is required.
 
-ES modules require a web server. GitHub Pages provides this automatically. The site uses `/our-wedding` as its deployment base path; its route fallback serves the existing static page while preserving the requested language URL. A missing or invalid language defaults to English. For a basic local preview of the source files, run `python -m http.server 8000` and visit `http://localhost:8000`; GitHub Pages routing fallback is only active when hosted on Pages.
+ES modules require a web server. GitHub Pages provides this automatically. The project site is hosted under `/OurWedding`; its route fallback serves the existing static page while preserving the requested language URL. A missing or invalid language defaults to English. For a basic local preview of the source files, run `python -m http.server 8000` and visit `http://localhost:8000`; GitHub Pages routing fallback is only active when hosted on Pages.
 
 ## Adding or Changing Content
 
