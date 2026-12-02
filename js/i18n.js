@@ -56,7 +56,7 @@ export function getCurrentRoute() {
 
 function routePath(language, page) {
   const basePath = getBasePath();
-  const pageSegment = page === 'home' ? '/' : `/${page}`;
+  const pageSegment = page === 'home' ? '/' : `/${page}/`;
   return `${basePath}/${language}${pageSegment}`;
 }
 

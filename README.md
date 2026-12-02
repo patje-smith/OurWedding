@@ -16,6 +16,8 @@ js/journey.js       CSV-driven combined travel distance card
 js/i18n.js          JSON loading, language-prefixed routing, and browser history sync
 js/404.js           GitHub Pages fallback for direct loads of language-prefixed routes
 404.html            GitHub Pages custom 404 entry point
+scripts/Generate-Routes.ps1
+                    Generates physical directory-index pages for GitHub Pages routes
 js/countdown.js     March 5, 2027 countdown for the home page
 locales/*.json      English, Italian, and Hungarian translations
 images/icons.svg    Shared SVG symbols used by the schedule
@@ -48,7 +50,7 @@ Keep layout rules in `css/main.css` and reusable design values in `css/variables
 
 Push the repository to GitHub, open **Settings → Pages**, and publish the repository's default branch. No build step or package installation is required.
 
-ES modules require a web server. GitHub Pages provides this automatically. The project site is hosted under `/OurWedding`; its route fallback serves the existing static page while preserving the requested language URL. A missing or invalid language defaults to English. For a basic local preview of the source files, run `python -m http.server 8000` and visit `http://localhost:8000`; GitHub Pages routing fallback is only active when hosted on Pages.
+ES modules require a web server. GitHub Pages provides this automatically. The project site is hosted under `/OurWedding`. Routes are generated as physical directory-index pages so GitHub Pages serves them directly without passing through its 404 page. After changing one of the source HTML pages, regenerate route copies with `powershell -ExecutionPolicy Bypass -File scripts/Generate-Routes.ps1` and include the generated files in the deployment. Unknown or invalid routes still use `404.html` and default to English. For a local preview using the same project base path, run `python -m http.server 8000` from the directory above this repository and visit `http://localhost:8000/OurWedding/`.
 
 ## Adding or Changing Content
 

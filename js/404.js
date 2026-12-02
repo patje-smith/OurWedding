@@ -37,7 +37,7 @@ function resolveRoute() {
 async function loadRequestedPage() {
   try {
     const route = resolveRoute();
-    const pageSegment = route.page === 'home' ? '/' : `/${route.page}`;
+    const pageSegment = route.page === 'home' ? '/' : `/${route.page}/`;
     const targetPath = `${SITE_BASE}/${route.language}${pageSegment}`;
     const pageUrl = `${SITE_BASE}/${PAGE_FILES[route.page]}`;
     const response = await fetch(pageUrl);
