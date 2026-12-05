@@ -102,6 +102,10 @@ async function applyLanguage(language, page) {
     link.hidden = linkLanguage !== (language === 'hu' ? 'en' : language);
   });
 
+  document.querySelectorAll('[data-travel-card]').forEach((card) => {
+    card.hidden = language === 'hu';
+  });
+
   document.querySelectorAll('[data-language]').forEach((button) => {
     const active = button.dataset.language === language;
     button.classList.toggle('language-switcher__button--active', active);
