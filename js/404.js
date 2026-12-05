@@ -1,4 +1,5 @@
-const SITE_BASE = '/OurWedding';
+const projectPath = window.location.pathname.match(/^\/(our-?wedding)(?=\/|$)/i);
+const SITE_BASE = projectPath ? `/${projectPath[1]}` : '';
 const PAGE_FILES = {
   home: 'index.html',
   program: 'program.html',
@@ -15,10 +16,10 @@ function getPage(segment) {
 }
 
 function resolveRoute() {
-  const segments = window.location.pathname
-    .replace(/^\/OurWedding\/?/, '')
-    .split('/')
-    .filter(Boolean);
+  const pathname = SITE_BASE
+    ? window.location.pathname.slice(SITE_BASE.length)
+    : window.location.pathname;
+  const segments = pathname.split('/').filter(Boolean);
   const first = segments[0];
   if (LANGUAGES.includes(first)) {
     return { language: first, page: getPage(segments[1]) };

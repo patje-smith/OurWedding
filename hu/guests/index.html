@@ -3,7 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <base href="/OurWedding/">
+  <base href="/">
+  <script>
+    const projectPath = window.location.pathname.match(/^\/(our-?wedding)(?=\/|$)/i);
+    document.querySelector('base').href = projectPath ? `/${projectPath[1]}/` : '/';
+  </script>
   <title>Guest Corner | Patrik &amp; Francesca</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

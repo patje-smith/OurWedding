@@ -9,7 +9,13 @@
     main { padding: 2rem; text-align: center; }
     p { color: #606c38; }
   </style>
-  <script src="/OurWedding/js/404.js" defer></script>
+  <script>
+    const projectPath = window.location.pathname.match(/^\/(our-?wedding)(?=\/|$)/i);
+    const siteBase = projectPath ? `/${projectPath[1]}` : '';
+    const fallbackScript = document.createElement('script');
+    fallbackScript.src = `${siteBase}/js/404.js`;
+    document.head.append(fallbackScript);
+  </script>
 </head>
 <body>
   <main>

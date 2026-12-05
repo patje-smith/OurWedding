@@ -1,6 +1,6 @@
 # Patrik & Francesca — Wedding Website
 
-A static, modular wedding website for GitHub Pages. English (`en`) is the default; Italian (`it`) and Hungarian (`hu`) are available through the language switcher. On GitHub Pages, language and page are encoded in paths such as `/OurWedding/it/guests`.
+A static, modular wedding website for GitHub Pages. English (`en`) is the default; Italian (`it`) and Hungarian (`hu`) are available through the language switcher. Language and page are encoded in paths such as `/it/guests`.
 
 ## Structure
 
@@ -50,7 +50,7 @@ Keep layout rules in `css/main.css` and reusable design values in `css/variables
 
 Push the repository to GitHub, open **Settings → Pages**, and publish the repository's default branch. No build step or package installation is required.
 
-ES modules require a web server. GitHub Pages provides this automatically. The project site is hosted under `/OurWedding`. Routes are generated as physical directory-index pages so GitHub Pages serves them directly without passing through its 404 page. After changing one of the source HTML pages, regenerate route copies with `powershell -ExecutionPolicy Bypass -File scripts/Generate-Routes.ps1` and include the generated files in the deployment. Unknown or invalid routes still use `404.html` and default to English. For a local preview using the same project base path, run `python -m http.server 8000` from the directory above this repository and visit `http://localhost:8000/OurWedding/`.
+ES modules require a web server. GitHub Pages provides this automatically. The base path is selected from the current URL: `/` on the custom domain and `/our-wedding/` or `/OurWedding/` (case-insensitive) on the repository project URL. Routes are generated as physical directory-index pages so GitHub Pages serves them directly without passing through its 404 page. After changing one of the source HTML pages, regenerate route copies with `powershell -ExecutionPolicy Bypass -File scripts/Generate-Routes.ps1` and include the generated files in the deployment. Unknown or invalid routes still use `404.html` and default to English. For a local preview using the project base path, run `python -m http.server 8000` from the directory above this repository and visit `http://localhost:8000/OurWedding/`.
 
 ## Adding or Changing Content
 
